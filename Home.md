@@ -1,1 +1,1 @@
-Welcome to the swift_study wiki!
+Swiftを使っていてのTips
